@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>贵宾的旅行手记 · 首页</title>
+<meta name="description" content="记录每一次出发：行程安排、花费、吃住推荐与复盘。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18l6-10 4 6 3-4 5 8H3z"/></svg></span>贵宾的旅行手记</a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="places.html">目的地</a>
+      <a href="guides.html">攻略库</a>
+      <a href="packing.html">行囊</a>
+      <a href="about.html">关于</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button"></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="note-banner">这是静态站原型，页面中的城市、花费与攻略均为示例数据；后续只需替换 assets/app.js 里的数据即可。</div>
+
+  <section class="hero">
+    <div>
+      <span class="eyebrow">旅行手记 · 2023—2026</span>
+      <h1>把走过的路，写成<br>下次出发前的底气</h1>
+      <p class="lead">每一趟出行都留下一份可复用的攻略：每日行程、真实花费、吃住推荐、避坑贴士与事后复盘。不赶景点，只记值得记住的部分。</p>
+      <div class="btn-row">
+        <a class="btn primary" href="guides.html">浏览攻略库 →</a>
+        <a class="btn" href="places.html">按目的地查看</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="山与海的日落插画">
+        <rect width="640" height="360" fill="#f3d8c4"/>
+        <circle cx="472" cy="92" r="44" fill="#e08b5a"/>
+        <path d="M0 250 L150 120 L300 250 Z" fill="#b8705b"/>
+        <path d="M210 250 L420 108 L640 250 Z" fill="#9b6558"/>
+        <rect x="0" y="246" width="640" height="114" fill="#d9a98a"/>
+        <path d="M0 300 Q180 272 340 296 T640 286 L640 360 L0 360 Z" fill="#3e5b4f"/>
+        <path d="M96 288 L96 244 L138 222 L180 244 L180 288 Z" fill="#6a4a4b"/>
+        <path d="M86 246 L138 216 L190 246" fill="none" stroke="#6a4a4b" stroke-width="9" stroke-linejoin="round"/>
+        <path d="M0 332 Q220 312 420 334 T640 324 L640 360 L0 360 Z" fill="#2e453c"/>
+      </svg>
+    </div>
+  </section>
+
+  <div class="stat-grid">
+    <div class="stat"><div class="num" id="stat-cities">18<small> 座</small></div><div class="label">到过的城市</div></div>
+    <div class="stat"><div class="num" id="stat-guides">3<small> 篇</small></div><div class="label">已整理攻略</div></div>
+    <div class="stat"><div class="num" id="stat-days">27<small> 天</small></div><div class="label">累计在路上</div></div>
+    <div class="stat"><div class="num" id="stat-spend">¥13,900</div><div class="label">示例累计花费</div></div>
+  </div>
+
+  <section class="section">
+    <div class="section-head">
+      <div><h2>最新攻略</h2><p>按出行时间排列，点开卡片可查看完整行程</p></div>
+      <a class="link-more" href="guides.html">全部 3 篇 →</a>
+    </div>
+    <div class="card-grid" id="latest-guides"></div>
+  </section>
+
+  <div class="grid-2 section">
+    <section class="card card-pad">
+      <div class="section-head" style="margin-bottom:12px">
+        <div><h2>足迹总览</h2><p>已到访的城市与评分</p></div>
+        <a class="link-more" href="places.html">目的地归档 →</a>
+      </div>
+      <div class="chips" id="region-overview" style="margin-bottom:0"></div>
+    </section>
+    <section class="card card-pad">
+      <div class="section-head" style="margin-bottom:12px">
+        <div><h2>年度速览</h2><p>由攻略数据汇总的示例统计</p></div>
+      </div>
+      <table>
+        <tr><th>年份</th><th class="num">趟数</th><th class="num">天数</th><th class="num">花费</th></tr>
+        <tr><td>2026</td><td class="num">1</td><td class="num">2</td><td class="num">¥1,200</td></tr>
+        <tr><td>2025</td><td class="num">2</td><td class="num">9</td><td class="num">¥9,400</td></tr>
+        <tr><td>2024</td><td class="num">1</td><td class="num">3</td><td class="num">¥3,300</td></tr>
+      </table>
+      <div class="btn-row" style="margin-top:14px">
+        <button class="btn" type="button" data-open-guide="kyoto">看京都攻略</button>
+        <a class="btn" href="packing.html">打开行前清单</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner"><span>© 2026 贵宾的旅行手记 · 静态站原型</span><span>愿你每次出发，都有备而来</span></div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

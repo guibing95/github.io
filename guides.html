@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>攻略库 · 阿岚的旅行手记</title>
+<meta name="description" content="每次旅行的完整攻略：每日行程、花费、吃住、避坑贴士与复盘。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18l6-10 4 6 3-4 5 8H3z"/></svg></span>阿岚的旅行手记</a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="places.html">目的地</a>
+      <a href="guides.html">攻略库</a>
+      <a href="packing.html">行囊</a>
+      <a href="about.html">关于</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button"></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <span class="eyebrow">Guides</span>
+    <h1>攻略库</h1>
+    <p>一篇攻略对应一趟出行。筛选或直接点开卡片，查看逐日行程、花费与复盘。</p>
+  </div>
+
+  <div class="chips" id="guide-region-chips">
+    <button class="chip active" type="button" data-region="全部">全部</button>
+    <button class="chip" type="button" data-region="国内">国内</button>
+    <button class="chip" type="button" data-region="海外">海外</button>
+  </div>
+
+  <div class="toolbar">
+    <input class="input" id="guide-search" type="search" placeholder="搜索城市、标签或关键词，例如：清晨、环湖、小吃">
+    <select class="select" id="guide-season" aria-label="按季节筛选">
+      <option value="全部">全部季节</option>
+      <option value="春">春</option>
+      <option value="夏">夏</option>
+      <option value="秋">秋</option>
+      <option value="冬">冬</option>
+    </select>
+  </div>
+
+  <div class="card-grid" id="guides-list" style="margin-bottom:12px"></div>
+  <div id="guide-detail-wrap"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner"><span>© 2026 阿岚的旅行手记 · 静态站原型</span><span>愿你每次出发，都有备而来</span></div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

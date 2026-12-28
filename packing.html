@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>行囊 · 阿岚的旅行手记</title>
+<meta name="description" content="可复用的行前清单、装备评价与预算估算模板。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18l6-10 4 6 3-4 5 8H3z"/></svg></span>阿岚的旅行手记</a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="places.html">目的地</a>
+      <a href="guides.html">攻略库</a>
+      <a href="packing.html">行囊</a>
+      <a href="about.html">关于</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button"></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <span class="eyebrow">Packing</span>
+    <h1>行囊</h1>
+    <p>每次出发前从这份清单勾选，用过的装备顺手打个分，预算表直接改数字就能估算。</p>
+  </div>
+
+  <section class="section">
+    <div class="section-head"><div><h2>行前清单</h2><p>勾选状态自动保存在本机浏览器，出发前可逐项核对</p></div></div>
+    <div class="grid-2">
+      <div class="card card-pad">
+        <h3 class="subhead">证件与预订</h3>
+        <div class="checklist" id="check-documents"></div>
+        <h3 class="subhead">衣物与鞋</h3>
+        <div class="checklist" id="check-clothes"></div>
+      </div>
+      <div class="card card-pad">
+        <h3 class="subhead">电子设备与用品</h3>
+        <div class="checklist" id="check-gear"></div>
+        <h3 class="subhead">常备药与防护</h3>
+        <div class="checklist" id="check-health"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card card-pad section">
+    <div class="section-head" style="margin-bottom:12px"><div><h2>装备评价</h2><p>真实用过再打分，下一次打包更有依据</p></div></div>
+    <table>
+      <thead><tr><th>装备</th><th>适用场景</th><th class="num">评分</th><th>备注</th></tr></thead>
+      <tbody id="gear-table"></tbody>
+    </table>
+  </section>
+
+  <section class="card card-pad section">
+    <div class="section-head" style="margin-bottom:12px"><div><h2>预算模板</h2><p>修改单价与数量，合计会实时更新（示例为 4 天行程）</p></div></div>
+    <table>
+      <thead><tr><th>分类</th><th>项目</th><th class="num">单价</th><th class="num">数量</th><th class="num">小计</th></tr></thead>
+      <tbody id="budget-body"></tbody>
+      <tfoot><tr class="total-row"><td colspan="4">预估总花费</td><td class="num" id="budget-total">¥0</td></tr></tfoot>
+    </table>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner"><span>© 2026 阿岚的旅行手记 · 静态站原型</span><span>愿你每次出发，都有备而来</span></div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
